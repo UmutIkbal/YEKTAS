@@ -1,20 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Gelir Turizm | Konforlu ve Zamanında Taşımacılık",
-  description: "Gelir Turizm resmi web sitesi. Personel, öğrenci ve özel transfer taşımacılık hizmetleri.",
+  title: "Yaktaş | Güvenli ve Konforlu Taşımacılık",
+  description: "Yaktaş resmi web sitesi. Personel, öğrenci, VIP transfer ve araç kiralama hizmetleri.",
 };
 
 export default function RootLayout({
@@ -23,10 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="tr" className="h-full antialiased">
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
