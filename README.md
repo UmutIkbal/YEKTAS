@@ -1,6 +1,6 @@
 # Yaktaş Kurumsal Web Sitesi
 
-Yaktaş'ın personel ve öğrenci taşımacılığı, VIP transfer, araç kiralama ve filo hizmetlerini tanıtan responsive kurumsal web sitesi.
+Yaktaş'ın personel ve öğrenci taşımacılığı, VIP transfer ve filo hizmetlerini tanıtan responsive kurumsal web sitesi.
 
 ## Özellikler
 

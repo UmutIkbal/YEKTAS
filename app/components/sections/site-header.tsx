@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 const navItems = [
@@ -16,10 +17,9 @@ export default function SiteHeader() {
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/15 bg-black/80 text-white shadow-lg backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-2.5 sm:flex-nowrap sm:gap-3 sm:py-3 lg:px-8">
-        <Link href="/#anasayfa" onClick={() => setIsMenuOpen(false)} className="flex items-center gap-3 text-lg font-semibold tracking-wide">
-          <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-600 text-sm font-bold">Y</span>
-          Yaktaş
+      <div className="site-header-inner mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-2.5 sm:flex-nowrap sm:gap-3 sm:py-3 lg:px-8">
+        <Link href="/#anasayfa" onClick={() => setIsMenuOpen(false)} className="site-logo inline-flex rounded-xl py-1" aria-label="Yaktaş ana sayfa">
+          <Image src="/yaktas-logo.svg" alt="Yaktaş" width={1270} height={515} priority className="site-logo-image h-8 w-auto sm:h-9" />
         </Link>
 
         <button
@@ -28,7 +28,7 @@ export default function SiteHeader() {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-navigation"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className="flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/5 sm:hidden"
+          className="mobile-menu-button flex h-10 w-10 flex-col items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/5 sm:hidden"
         >
           <span className={`h-0.5 w-5 bg-white transition ${isMenuOpen ? "translate-y-2 rotate-45" : ""}`} />
           <span className={`h-0.5 w-5 bg-white transition ${isMenuOpen ? "opacity-0" : ""}`} />

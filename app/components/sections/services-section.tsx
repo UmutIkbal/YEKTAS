@@ -4,7 +4,6 @@ const services = [
   { title: "Personel Taşımacılığı", description: "Şirketlerin çalışanları için düzenli, güvenli ve zamanında ulaşım çözümleri sunuyoruz." },
   { title: "Öğrenci Taşımacılığı", description: "Okul servisleri ve öğrenci transferlerinde güvenli, düzenli ve özenli bir ulaşım deneyimi sunuyoruz." },
   { title: "Turizm ve VIP Transfer", description: "İş toplantıları, özel davetler ve turistik transferlerde ayrıcalıklı hizmet anlayışıyla yanınızdayız." },
-  { title: "Araç Kiralama", description: "İhtiyacınıza göre esnek, bakımlı ve güvenilir araç seçenekleriyle yolculuğunuzu kolaylaştırıyoruz." },
 ];
 
 export default function ServicesSection() {
@@ -16,7 +15,7 @@ export default function ServicesSection() {
           <h2 className="mt-4 text-3xl font-semibold sm:text-5xl">Her ihtiyaca uygun taşımacılık çözümleri</h2>
           <p className="mt-5 text-lg leading-8 text-slate-300">Her yolculukta güven, konfor ve dakiklik ilkelerimizden sapmadan hizmet veriyoruz.</p>
         </div>
-        <div className="no-scrollbar mt-8 flex gap-4 overflow-x-auto sm:mt-10 md:grid md:grid-cols-2 md:gap-6 xl:grid-cols-4">
+        <div className="no-scrollbar mt-8 flex gap-4 overflow-x-auto sm:mt-10 md:grid md:grid-cols-3 md:gap-6">
           {services.map((service, index) => (
             <article key={service.title} className="group min-w-[82%] rounded-[1.5rem] border border-white/10 bg-white/5 p-6 transition hover:-translate-y-1 hover:border-red-500/50 hover:bg-white/10 md:min-w-0 md:p-7">
               <span className="text-sm font-semibold text-red-400">0{index + 1}</span>

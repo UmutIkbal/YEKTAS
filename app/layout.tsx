@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Yaktaş | Güvenli ve Konforlu Taşımacılık",
-  description: "Yaktaş resmi web sitesi. Personel, öğrenci, VIP transfer ve araç kiralama hizmetleri.",
+  description: "Yaktaş resmi web sitesi. Personel, öğrenci ve VIP transfer hizmetleri.",
 };
 
 export default function RootLayout({

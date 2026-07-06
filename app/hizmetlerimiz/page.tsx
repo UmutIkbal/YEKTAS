@@ -3,7 +3,7 @@ import ServicesDetailPage from "../components/pages/services-detail-page";
 
 export const metadata: Metadata = {
   title: "Hizmetlerimiz | Yaktaş",
-  description: "Personel, öğrenci, VIP transfer ve araç kiralama hizmetlerimiz.",
+  description: "Personel, öğrenci ve VIP transfer hizmetlerimiz.",
 };
 
 export default function HizmetlerimizPage() {

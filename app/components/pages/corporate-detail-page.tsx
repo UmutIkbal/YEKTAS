@@ -1,4 +1,6 @@
 import DetailPageShell from "../detail-page-shell";
+import CertificatesCarousel from "../corporate/certificates-carousel";
+import TechnologyPartnerSection from "../corporate/technology-partner-section";
 
 const values = [
   { title: "Güvenlik", text: "Araç, sürücü ve rota süreçlerini yolculuk öncesinden tamamlanana kadar düzenli olarak kontrol ederiz." },
@@ -14,12 +16,12 @@ export default function CorporateDetailPage() {
         <article className="rounded-3xl bg-slate-900 p-6 text-white shadow-xl sm:rounded-[2rem] sm:p-8 lg:p-10">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-red-300">Misyonumuz</p>
           <h2 className="mt-3 text-2xl font-semibold sm:mt-4 sm:text-3xl">Her yolculukta güvenilir bir çözüm ortağı olmak</h2>
-          <p className="mt-4 leading-7 text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">Müşterilerimizin ulaşım ihtiyaçlarını doğru planlama, bakımlı araçlar ve deneyimli ekiplerle karşılayarak güvenli ve konforlu bir hizmet sunmak.</p>
+          <p className="mt-4 leading-7 text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">Müşterilerimizin ulaşım ihtiyaçlarını doğru planlama, bakımlı araçlar ve deneyimli ekiplerle karşılayarak güvenli ve konforlu bir hizmet sunmak. Her yolculukta açık iletişim kurarak uzun vadeli güven ilişkileri oluşturmak.</p>
         </article>
         <article className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:rounded-[2rem] sm:p-8 lg:p-10">
           <p className="text-sm font-semibold uppercase tracking-[0.25em] text-red-600">Vizyonumuz</p>
           <h2 className="mt-3 text-2xl font-semibold sm:mt-4 sm:text-3xl">Taşımacılıkta örnek gösterilen marka olmak</h2>
-          <p className="mt-4 leading-7 text-slate-600 sm:mt-5 sm:text-lg sm:leading-8">Teknolojiyi ve operasyon deneyimini bir araya getirerek güvenilir, yenilikçi ve sürdürülebilir taşımacılık çözümleri geliştirmek.</p>
+          <p className="mt-4 leading-7 text-slate-600 sm:mt-5 sm:text-lg sm:leading-8">Teknolojiyi ve operasyon deneyimini bir araya getirerek güvenilir, yenilikçi ve sürdürülebilir taşımacılık çözümleri geliştirmek. Hizmet kalitemizle sektörde örnek gösterilen ve tercih edilen bir marka haline gelmek.</p>
         </article>
       </section>
       <section className="mt-10 sm:mt-16">
@@ -34,10 +36,8 @@ export default function CorporateDetailPage() {
           ))}
         </div>
       </section>
-      <section className="mt-10 rounded-3xl border border-red-100 bg-red-50 p-6 sm:mt-16 sm:rounded-[2rem] sm:p-8 lg:p-10">
-        <h2 className="text-2xl font-semibold sm:text-3xl">Belgeler, yetkiler ve operasyon güvencesi</h2>
-        <p className="mt-4 max-w-4xl leading-7 text-slate-700 sm:mt-5 sm:text-lg sm:leading-8">Faaliyetlerimizi ilgili mevzuata uygun şekilde yürütür; araç bakım kayıtları, sürücü kontrolleri, sigorta süreçleri ve operasyon planlarını düzenli olarak takip ederiz. Her hizmet öncesinde ihtiyaca uygun araç ve rota değerlendirmesi yaparız.</p>
-      </section>
+      <TechnologyPartnerSection />
+      <CertificatesCarousel />
     </DetailPageShell>
   );
 }

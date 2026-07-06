@@ -20,12 +20,12 @@ export default function CorporateSection() {
           <article className="min-w-[85%] rounded-[1.5rem] border border-slate-200 bg-white p-6 shadow-sm sm:min-w-0 sm:p-8">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-red-600">Misyonumuz</p>
             <h3 className="mt-3 text-2xl font-semibold">Her rotada yüksek standart</h3>
-            <p className="mt-4 leading-7 text-slate-600">Müşterilerimizin güvenli, düzenli ve konforlu ulaşım ihtiyaçlarını en yüksek standartlarda karşılamak.</p>
+            <p className="mt-4 leading-7 text-slate-600">Müşterilerimizin güvenli, düzenli ve konforlu ulaşım ihtiyaçlarını en yüksek standartlarda karşılamak. Her yolculukta güven veren, çözüm odaklı ve sürdürülebilir bir hizmet deneyimi sunmak.</p>
           </article>
           <article className="min-w-[85%] rounded-[1.5rem] border border-slate-200 bg-white p-6 shadow-sm sm:min-w-0 sm:p-8">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-red-600">Vizyonumuz</p>
             <h3 className="mt-3 text-2xl font-semibold">Güvenilir ve sürdürülebilir</h3>
-            <p className="mt-4 leading-7 text-slate-600">Taşımacılık sektöründe inovatif ve sürdürülebilir hizmet anlayışını sürekli geliştirmek.</p>
+            <p className="mt-4 leading-7 text-slate-600">Taşımacılık sektöründe inovatif ve sürdürülebilir hizmet anlayışını sürekli geliştirmek. Teknoloji ve operasyon gücümüzle sektörde örnek gösterilen güvenilir bir marka olmak.</p>
           </article>
         </div>
       </div>
