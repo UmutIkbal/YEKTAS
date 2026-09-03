@@ -9,7 +9,7 @@ export default function ContactSection() {
           <div className="contact-links mt-8 space-y-3">
             <a href="tel:+905550363236" className="flex justify-between rounded-2xl border border-white/15 bg-white/5 px-5 py-4 transition hover:border-red-400"><span>Telefon</span><strong>0555 036 32 36</strong></a>
             <a href="https://wa.me/905550363236" target="_blank" rel="noreferrer" className="flex justify-between rounded-2xl border border-white/15 bg-white/5 px-5 py-4 transition hover:border-red-400"><span>WhatsApp</span><strong>Hemen yazın</strong></a>
-            <a href="mailto:İnfo@yaktasturizm.com" className="flex flex-wrap justify-between gap-2 rounded-2xl border border-white/15 bg-white/5 px-5 py-4 transition hover:border-red-400"><span>E-posta</span><strong>İnfo@yaktasturizm.com</strong></a>
+            <a href="mailto:info@yaktasturizm.com" className="flex flex-wrap justify-between gap-2 rounded-2xl border border-white/15 bg-white/5 px-5 py-4 transition hover:border-red-400"><span>E-posta</span><strong>info@yaktasturizm.com</strong></a>
             <a href="https://www.instagram.com/yaktasturizm?utm_source=qr" target="_blank" rel="noreferrer" className="flex justify-between rounded-2xl border border-white/15 bg-white/5 px-5 py-4 transition hover:border-red-400"><span>Instagram</span><strong>@yaktasturizm</strong></a>
           </div>
           <p className="mt-7 text-slate-300"><strong className="text-white">Adres:</strong> Firüzköy Mah. Ali Gülmez Cad. No:94/A Avcılar / İstanbul</p>
