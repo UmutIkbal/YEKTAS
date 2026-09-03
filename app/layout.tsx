@@ -13,6 +13,10 @@ export const metadata: Metadata = {
   authors: [{ name: "Yaktaş", url: "https://yaktasturizm.com" }],
   creator: "Yaktaş",
   publisher: "Yaktaş",
+  icons: {
+    icon: [{ url: "/icon.svg", type: "image/svg+xml", sizes: "any" }],
+    shortcut: "/icon.svg",
+  },
   openGraph: {
     type: "website",
     locale: "tr_TR",
@@ -49,6 +53,8 @@ export default function RootLayout({
     "@type": "LocalBusiness",
     name: "Yaktaş",
     url: "https://yaktasturizm.com",
+    logo: "https://yaktasturizm.com/icon.svg",
+    image: "https://yaktasturizm.com/icon.svg",
     email: "info@yaktasturizm.com",
     telephone: "+90 555 036 32 36",
     address: {
